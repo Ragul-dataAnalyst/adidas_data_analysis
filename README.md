@@ -25,10 +25,6 @@ Interactive Filters
   * Region filter
   * Invoice date filter
 
-Dashboard Preview
-
-![Adidas Dashboard Screenshot](adidas_dashboard_screenshot.png)
-
 Tools & Technologies
 
 * **Microsoft Excel / Power BI** for dashboard creation
